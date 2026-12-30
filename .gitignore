@@ -1,0 +1,19 @@
+# Build output
+/build/
+/out/
+
+# IDE / editor state
+/.vs/
+/.vscode/
+*.user
+*.suo
+*.aps
+*.sdf
+*.opensdf
+*.VC.db
+*.VC.opendb
+
+
+# Excluded from upload
+/SVR Change Your Bindings Tool.html
+/nul
